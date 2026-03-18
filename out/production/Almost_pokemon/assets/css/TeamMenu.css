@@ -1,0 +1,50 @@
+/* Credit: chatgpt :) */
+.anchor-pane {
+    -fx-padding: 20;
+}
+
+#team {
+    -fx-spacing: 10;
+    -fx-pref-height: 70;
+    -fx-layout-x: 20;
+    -fx-layout-y: 20;
+}
+
+#addButton {
+    -fx-pref-width: 60;
+    -fx-pref-height: 60;
+    -fx-alignment: center;
+}
+
+.hbox {
+    -fx-spacing: 15;
+    -fx-alignment: center-left;
+}
+
+.hbox > .vbox:first-child {
+    -fx-pref-width: 120;
+    -fx-spacing: 5;
+}
+
+#pokemonItem {
+    -fx-pref-width: 180;
+}
+
+#moveList {
+    -fx-spacing: 5;
+    -fx-pref-width: 200;
+}
+
+#moveList .combo-box {
+    -fx-pref-width: 180;
+}
+
+#stats {
+    -fx-spacing: 3;
+    -fx-pref-width: 120;
+}
+
+.button {
+    -fx-pref-width: 40;
+    -fx-pref-height: 40;
+}

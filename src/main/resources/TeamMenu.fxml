@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.controllers.TeamMenuController"
+      prefHeight="700.0" prefWidth="800.0">
+
+    <HBox fx:id="team">
+            <Button fx:id="addButton" text="➕"  onAction="#selectNone"/>
+    </HBox>
+
+    <HBox>
+        <HBox>
+            <VBox >
+                <Text>Name</Text>
+                <Text fx:id="pokemonName" />
+            </VBox>
+            <VBox >
+                <Text>Type(s)</Text>
+                <Text fx:id="pokemonTypes" />
+            </VBox>
+        </HBox>
+        <ComboBox fx:id="pokemonItem" />
+        <VBox fx:id="moveList">
+            <ComboBox />
+            <ComboBox />
+            <ComboBox />
+            <ComboBox />
+        </VBox>
+        <VBox fx:id="stats">
+            <Text>Stats</Text>
+            <Text/>
+            <Text/>
+            <Text/>
+            <Text/>
+            <Text/>
+            <Text/>
+        </VBox>
+        <Button text="🗑" onAction="#delPokemon"/>
+        <Button text="Add" onAction="#addPokemon"/>
+        <Button text="????" onAction="#addRandomTeam"/>
+        <Button text="Fight" onAction="#start" />
+    </HBox>
+
+    <TableView fx:id="pokedexTable">
+        <columns>
+            <TableColumn fx:id="nameColumn" text="Name"/>
+            <TableColumn fx:id="hpColumn" text="HP"/>
+            <TableColumn fx:id="attackColumn" text="Attack"/>
+            <TableColumn fx:id="defenseColumn" text="Defense"/>
+            <TableColumn fx:id="spAttackColumn" text="Sp. Atk"/>
+            <TableColumn fx:id="spDefenseColumn" text="Sp. Def"/>
+            <TableColumn fx:id="speedColumn" text="Speed"/>
+        </columns>
+    </TableView>
+
+</VBox>

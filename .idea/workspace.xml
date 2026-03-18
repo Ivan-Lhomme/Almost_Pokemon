@@ -1,48 +1,125 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="28b6a66c-31fb-4987-acda-1a2166c85c5f" name="Changes" comment="The adventure begin.">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/Game.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/controllers/AbstractController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/controllers/BattleController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/controllers/MenuController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/controllers/TeamMenuController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/lists/Moves.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/lists/Pokemons.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/lists/RoundData.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/lists/Types.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/models/Bot.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/models/IEffect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/models/Move.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/models/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/models/Pokemon.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/models/RoundHistory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/models/RoundPlayerData.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/models/Type.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/status/Burn.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/status/Freeze.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/status/NoEffect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/status/Paralyze.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/status/Poison.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/status/StatuEffect.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/Battle.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/TeamMenu.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/css/Battle.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/css/Menu.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/css/TeamMenu.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="FxmlFile" />
+        <option value="CSS File" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Ivan-Lhomme&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Ivan-Lhomme/Almost_Pokemon.git&quot;,
+    &quot;accountId&quot;: &quot;7b403165-d1d3-495f-aaeb-49b9585659a2&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="3Alt9HcjvsjytgjtDwBNqORVBQi" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.App.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "project.structure.last.edited": "Libraries",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "preferences.externalDependencies"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.App.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Notification.DisplayName-DoNotAsk-vcs.commit.finished.initial&quot;: &quot;10 files committed&quot;,
+    &quot;Notification.DoNotAsk-vcs.commit.finished.initial&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;create.test.in.the.same.root&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/123fi/IdeaProjects/java_course/Almost_Pokemon&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\123fi\IdeaProjects\java_course\Almost_Pokemon\src\main\resources\assets\css" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="ls" />
+    </option>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -58,15 +135,59 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1773178836872</updated>
-      <workItem from="1773178838490" duration="767000" />
+      <workItem from="1773178838490" duration="3495000" />
+      <workItem from="1773225458037" duration="348000" />
+      <workItem from="1773225827369" duration="8910000" />
+      <workItem from="1773263043688" duration="6427000" />
+      <workItem from="1773301742503" duration="2543000" />
+      <workItem from="1773305698983" duration="27000" />
+      <workItem from="1773316195703" duration="180000" />
+      <workItem from="1773316422596" duration="15481000" />
+      <workItem from="1773347111546" duration="9455000" />
+      <workItem from="1773388307957" duration="15507000" />
+      <workItem from="1773407962875" duration="8906000" />
+      <workItem from="1773422996003" duration="9829000" />
+      <workItem from="1773480772515" duration="17013000" />
+      <workItem from="1773507563216" duration="14871000" />
+      <workItem from="1773564015723" duration="23517000" />
+      <workItem from="1773611188380" duration="5580000" />
+      <workItem from="1773650045869" duration="234000" />
+      <workItem from="1773650320551" duration="38028000" />
+      <workItem from="1773733275128" duration="29472000" />
+      <workItem from="1773770462046" duration="12019000" />
+      <workItem from="1773819835954" duration="36202000" />
     </task>
+    <task id="LOCAL-00001" summary="The adventure begin.">
+      <option name="closed" value="true" />
+      <created>1773179688358</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1773179688359</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="The adventure begin." />
     <option name="LAST_COMMIT_MESSAGE" value="The adventure begin." />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>

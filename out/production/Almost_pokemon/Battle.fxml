@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.HBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.controllers.BattleController">
+
+    <top>
+        <VBox>
+            <HBox fx:id="player2PokemonsBox"/>
+            <VBox>
+                <HBox>
+                    <Text fx:id="player2PokemonName"/>
+                    <Text fx:id="player2PokemonTypes"/>
+                </HBox>
+                <HBox>
+                    <ProgressBar fx:id="player2HpBar"/>
+                    <Text fx:id="player2Hp">10/50</Text>
+                </HBox>
+            </VBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TextArea fx:id="battleHistory" editable="false"/>
+    </center>
+
+    <bottom>
+        <VBox>
+            <VBox>
+                <HBox>
+                    <Text fx:id="player1PokemonName"/>
+                    <Text fx:id="player1PokemonTypes"/>
+                </HBox>
+                <HBox>
+                    <ProgressBar fx:id="player1HpBar"/>
+                    <Text fx:id="player1Hp">10/50</Text>
+                </HBox>
+            </VBox>
+
+            <HBox fx:id="movesBox"/>
+            <HBox fx:id="player1PokemonsBox"/>
+        </VBox>
+    </bottom>
+
+</BorderPane>
